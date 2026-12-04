@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T21:47:52Z",
+"updated": "2026-12-04T22:29:50Z",
 "commands": {
 "!": {
 "name": "! a",
@@ -18095,7 +18095,7 @@
 ],
 "status": "ok",
 "syntax": [
-"pylonAction [vehicle, pylon, actionPath(, arguments)]"
+"pylonAction [vehicle, pylon, actionPath, arguments]"
 ]
 },
 "queryitemspool": {
@@ -20068,7 +20068,7 @@
 ],
 "status": "ok",
 "syntax": [
-"sender sendTask [receiver,[type] or [type,parentTask],priority,name1,value1,name2,value2,...]"
+"sender sendTask [receiver,taskType,priority,name1,value1,name2,value2,...]"
 ]
 },
 "sendtaskresult": {
@@ -24215,7 +24215,7 @@
 ],
 "status": "ok",
 "syntax": [
-"soundParams id or sound"
+"soundParams sound"
 ]
 },
 "soundvolume": {
@@ -24388,7 +24388,7 @@
 ],
 "status": "ok",
 "syntax": [
-"stopSound id or sound"
+"stopSound sound"
 ]
 },
 "str": {
