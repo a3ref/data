@@ -30062,9 +30062,9 @@
    "Introduced with Arma 3 version 1.56",
    "Scripting Commands"
   ],
-  "revid": 377599,
-  "timestamp": "2026-01-02T07:01:24Z",
-  "wikitext": "{{RV|type=command\n\n|game1= arma3\n|version1= 1.56\n\n|gr1= Eden Editor\n\n|descr= Returns an array of all currently placed [[Eden Entity|Eden Editor entities]].\n{{Feature|Eden Editor|This information is only available in [[:Category:Eden Editor|Eden Editor]]. If used during mission, it will return {{hl|[<nowiki/>[],[],[],[],[],[],[],[-999]]}}.}}\n\n|s1= [[all3DENEntities]] \n\n|r1= [[Array of Eden Entities]]\n\n|x1= <sqf>systemChat str all3DENEntities;</sqf>\n\n|x2= <sqf>all3DENEntities params [\"_objects\", \"_groups\", \"_triggers\", \"_systems\", \"_waypoints\", \"_markers\", \"_layers\", \"_comments\"];</sqf>\n\n|x3= <sqf>\n// select all Eden entities\nset3DENSelected all3DENEntities;\n</sqf>\n\n|seealso= [[get3DENMouseOver]] [[delete3DENEntities]] [[get3DENEntityID]] [[get3DENSelected]]\n}}"
+  "revid": 379944,
+  "timestamp": "2026-12-05T06:59:31Z",
+  "wikitext": "{{RV|type=command\n\n|game1= arma3\n|version1= 1.56\n\n|gr1= Eden Editor\n\n|descr= Returns an array of all currently placed [[Eden Entity|Eden Editor entities]].\n{{Feature|Eden Editor|This information is only available in [[:Category:Eden Editor|Eden Editor]]. If used during mission, it will return {{hl|[<nowiki/>[],[],[],[],[],[],[],[-999]]}}.}}\n\n|s1= [[all3DENEntities]] \n\n|r1= [[Array]] in format [objects, groups, triggers, systems, waypoints, markers, layers, comments]:\n* objects: [[Array]] of [[Object]]s\n* groups: [[Array]] of [[Group]]s\n* triggers: [[Array]] of [[Object]]s\n* systems: [[Array]] of [[Object]]s\n* waypoints: [[Array]] of [[Waypoint]]s\n* markers: [[Array]] of [[String]]s\n* layers: [[Array]] of [[Number]]s\n* comments: [[Array]] of [[Number]]s\n\n|x1= <sqf>systemChat str all3DENEntities;</sqf>\n\n|x2= <sqf>all3DENEntities params [\"_objects\", \"_groups\", \"_triggers\", \"_systems\", \"_waypoints\", \"_markers\", \"_layers\", \"_comments\"];</sqf>\n\n|x3= <sqf>\n// select all Eden entities\nset3DENSelected all3DENEntities;\n</sqf>\n\n|seealso= [[get3DENMouseOver]] [[delete3DENEntities]] [[get3DENEntityID]] [[get3DENSelected]]\n}}"
  },
  "17560": {
   "title": "delete3DENEntities",
