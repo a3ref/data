@@ -29293,9 +29293,9 @@
    "Introduced with Arma 3 version 1.42",
    "Scripting Commands"
   ],
-  "revid": 320943,
-  "timestamp": "2022-05-13T10:04:43Z",
-  "wikitext": "{{RV|type=command\n\n|game1= arma3\n|version1= 1.42\n|arg= local\n\n|gr1= Object Manipulation\n\n|descr= Gets the suppression value for the given unit. Returns varying [[Number]] between 0 and 1, or -1 if suppression is disabled ({{hl|[[disableAI]] \"SUPPRESSION\"}}) or the suppression value is not available. Suppression is not calculated for player entities and is always 0, unless it is set with [[setSuppression]]. In this case the return value is the set value. Before Arma 3 v1.92 this command could return [[nil]].<br><br>  \n{{Feature | important | The unit must not be [[objNull]], must be [[Multiplayer Scripting#Locality|local]] and [[alive]]}}\n\n|s1= [[getSuppression]] unit\n\n|p1= unit: [[Object]]\n\n|r1= [[Number]] - from 0 to 1, or -1 if suppression is not available.\n\n|x1= <sqf>getSuppression AI_unit_1;</sqf>\n\n|seealso= [[setSuppression]] [[suppressFor]] [[disableAI]] [[enableAI]]\n}}"
+  "revid": 379956,
+  "timestamp": "2026-12-15T14:50:44Z",
+  "wikitext": "{{RV|type=command\n\n|game1= arma3\n|version1= 1.42\n|arg= local\n\n|gr1= Object Manipulation\n\n|descr= Get the suppression value for the given unit.\n{{Feature|informative|\nSuppression is not calculated for player entities and is always 0, unless it is set with [[setSuppression]].\nIn this case the return value is the set value.\n}}\n\n|s1= [[getSuppression]] unit\n\n|p1= unit: [[Object]] - must be {{Link|Multiplayer Scripting#Locality|local}}, [[alive]], and not [[objNull]]\n\n|r1= [[Number]] - in range 0..<syntaxhighlight lang=\"cpp\" inline>CfgBrains->maxSuppression</syntaxhighlight> (0..1 unmodded), or -1 if suppression is unavailable/disabled (<sqf inline>unitName disableAI \"SUPPRESSION\"</sqf>). {{Feature|important|Could return [[nil]] before {{GVI|arma3|1.92}}.}}\n\n|x1= <sqf>getSuppression AI_unit_1;</sqf>\n\n|seealso= [[setSuppression]] [[suppressFor]] [[disableAI]] [[enableAI]]\n}}"
  },
  "17114": {
   "title": "sort",
