@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T16:19:43Z",
+"updated": "2026-12-17T09:08:01Z",
 "commands": {
 "!": {
 "name": "! a",
@@ -6827,7 +6827,7 @@
 ],
 "status": "ok",
 "syntax": [
-"diag_codePerformance [code, arguments, cycles]"
+"diag_codePerformance [code, arguments, cycles, ignoreTimeLimit]"
 ]
 },
 "diag_deltatime": {
@@ -8155,7 +8155,7 @@
 "status": "ok",
 "syntax": [
 "channelID enableChannel enable",
-"channelID enableChannel [chat, VoN]"
+"channelID enableChannel [chat, VoN, enableMapMarkers, enableMapDrawing]"
 ]
 },
 "enablecollisionwith": {
@@ -20767,7 +20767,7 @@
 "status": "ok",
 "syntax": [
 "object setDamage damage",
-"object setDamage [damage, useEffects, killer, instigator, allowResurrection]"
+"object setDamage [damage, useEffects, killer, instigator, allowResurrection, shot]"
 ]
 },
 "setdammage": {
