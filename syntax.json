@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:09:10Z",
+"updated": "2026-12-20T11:42:12Z",
 "commands": {
 "!": {
 "name": "! a",
@@ -31203,6 +31203,10 @@
 },
 "bis_fnc_getcloudletparams": {
 "name": "BIS_fnc_getCloudletParams",
+"status": "ok"
+},
+"bis_fnc_getdlc": {
+"name": "BIS_fnc_getDLC",
 "status": "ok"
 },
 "bis_fnc_getfactions": {

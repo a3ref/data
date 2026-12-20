@@ -27609,5 +27609,18 @@
   "revid": 380055,
   "timestamp": "2026-12-17T08:59:19Z",
   "wikitext": "{{RV|type=function\n\n|game1= arma3\n|version1= 2.22\n\n|gr1= Radio\n\n|descr=\tConverts chat channel number, used in [[currentChannel]], [[enableChannel]], etc to radio channel id, used in [[radioChannelAdd]], [[radioChannelSetLabel]], etc.\n\n|s1= channelNum call [[BIS_fnc_channelNumToRadioChannelID]]\n\n|p1= channelNum: [[Number]] - channel number (6..15, 26..65)\n\n|r1= [[Number]] in range 1..50 - radio channel id\n\n|x1= <sqf>26 call BIS_fnc_channelNumToRadioChannelID; // 11</sqf>\n\n|seealso= [[BIS_fnc_radioChannelIDToChannelNum]] [[radioChannelCreate]] [[currentChannel]]\n}}"
+ },
+ "49487": {
+  "title": "BIS fnc getDLC",
+  "categories": [
+   "Arma 3: Functions",
+   "Arma 3: New Functions",
+   "Function Group: Configs",
+   "Functions",
+   "Introduced with Arma 3 version 2.22"
+  ],
+  "revid": 380156,
+  "timestamp": "2026-12-19T09:53:28Z",
+  "wikitext": "{{RV|type=function\n\n|game1= arma3\n|version1= 2.22\n\n|gr1= Configs\n\n|descr= Returns DLC of given item config.\n\n|s1= [config] call [[BIS_fnc_getDLC]]\n\n|p1= config: [[Config]]\n\n|r1= [[String]] - DLC classname or empty string if not found\n\n|x1= <sqf>[configOf player] call BIS_fnc_getDLC;</sqf>\n\n|seealso= [[:Category:Command Group: DLC|Command Group: DLC]]\n}}"
  }
 }

@@ -38525,9 +38525,9 @@
    "Introduced with Arma 3 version 2.06",
    "Scripting Commands"
   ],
-  "revid": 379221,
-  "timestamp": "2026-10-30T22:51:35Z",
-  "wikitext": "{{RV|type=command\n\n|game1= arma3\n|version1= 2.06\n\n|gr1= HashMap\n\n|descr= Processes provided ''value''<nowiki/>'s hash, and encodes it using {{Link|https://en.wikipedia.org/wiki/Base64|Base64}}. The hash algorithm is {{Link|https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function|FNV-1A 64bit}}.\n{{Feature|informative|A hash value remains the same between game restarts but for [[Object]] and [[Group]] type, their hash being based on their [[netId]].}}\n\n|s1= [[hashValue]] value\n\n|p1= value: [[Array]], [[Boolean]], [[Code]], [[Config]], [[Group]], [[HashMap]], [[Namespace]], [[NaN]], [[Number]], [[Object]], [[Script Handle]], [[Side]] or [[String]]\n\n|r1= [[String]] - base64-encoded 64 bits hash\n\n|x1= <sqf>private _valueHash = hashValue \"Hello There\";</sqf>\n\n|x2= <sqf>private _isCorrectPW = hashValue _enteredPassword == \"eWkXUUqiinE\";</sqf>\n\n|x3= <sqf>hashValue (systemTime joinString \"\"); // Returns a unique hash value such as \"xoMQ9qd7S60\"</sqf>\n\n|seealso= [[createHashMap]] [[values]]\n}}"
+  "revid": 380158,
+  "timestamp": "2026-12-20T11:42:12Z",
+  "wikitext": "{{RV|type=command\n\n|game1= arma3\n|version1= 2.06\n\n|gr1= HashMap\n\n|descr= Processes provided ''value''<nowiki/>'s hash, and encodes it using {{Link|https://en.wikipedia.org/wiki/Base64|Base64}}. The hash algorithm is {{Link|https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function|FNV-1A 64bit}}.\n{{Feature|informative|A hash value remains the same between game restarts but for [[Object]] and [[Group]] type, their hash being based on their [[netId]].}}\n\n|s1= [[hashValue]] value\n\n|p1= value: [[Array]], [[Boolean]], [[Code]], [[Config]], [[Group]], [[HashMap]], [[Namespace]], [[NaN]], [[Number]], [[Object]], [[Script Handle]], [[Side]] or [[String]]\n\n|r1= [[String]] - base64-encoded 64 bits hash\n\n|x1= <sqf>private _valueHash = hashValue \"Hello There\";</sqf>\n\n|x2= <sqf>private _isCorrectPW = hashValue _enteredPassword == \"eWkXUUqiinE\";</sqf>\n\n|x3= <sqf>hashValue systemTime; // Returns a unique hash value</sqf>\n\n|seealso= [[createHashMap]] [[values]]\n}}"
  },
  "31836": {
   "title": "ambientTemperature",
