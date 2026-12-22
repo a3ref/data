@@ -40041,9 +40041,9 @@
    "Introduced with Arma 3 version 2.18",
    "Scripting Commands"
   ],
-  "revid": 369774,
-  "timestamp": "2024-10-08T15:08:59Z",
-  "wikitext": "{{RV|type=command\n\n|game1= arma3\n|version1= 2.18\n\n|arg= local\n\n|gr1= AI Behaviour\n\n|descr= Returns whether the [[useAISteeringComponent|AI steering component]] feature is enabled for the specified vehicle.\n\n|s1= [[isAISteeringComponentEnabled]] vehicle\n\n|p1= vehicle: [[Object]]\n\n|r1= [[Boolean]] - [[true]] if AI steering component is supported by the vehicle (i.e. defined in config) and enabled, [[false]] otherwise\n\n|x1= <sqf>isAISteeringComponentEnabled myTank;</sqf>\n\n|seealso= [[useAISteeringComponent]] [[isUsingAISteeringComponent]]\n}}"
+  "revid": 380203,
+  "timestamp": "2026-12-22T09:10:51Z",
+  "wikitext": "{{RV|type=command\n\n|game1= arma3\n|version1= 2.18\n\n|arg= local\n\n|gr1= AI Behaviour\n\n|descr= Returns whether the [[useAISteeringComponent|AI steering component]] feature is enabled for the specified vehicle.\n\n|s1= [[isAISteeringComponentEnabled]] vehicle\n\n|p1= vehicle: [[Object]]\n\n|r1= [[Boolean]] - [[true]] if AI steering component is supported by the vehicle (i.e. defined in config) and enabled, [[false]] otherwise\n\n|x1= <sqf>isAISteeringComponentEnabled myTank;</sqf>\n\n|seealso= [[useAISteeringComponent]] [[isUsingAISteeringComponent]]\n}}\n\n{{Note\n|user= .kju\n|timestamp= 20261222091051\n|text= The per vehicle check of [[isAISteeringComponentEnabled]] does not check the global state. Use [[isUsingAISteeringComponent]] in addition, in case the general availability could be relevant too.\n}}"
  },
  "37981": {
   "title": "throwables",
